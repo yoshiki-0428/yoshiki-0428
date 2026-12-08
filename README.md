@@ -3,6 +3,12 @@
 
 <p>Welcome to my page! I'm <b>Yoshiki Ohashi</b>, Backend, Frontend developer from <b>Niigata, Japan</b>. Now I lived in <b>Tokyo</b>. I prefer to work the hybrid.
 
+<h3>Currently</h3>
+
+<ul>
+<li><b>Medley, Inc.</b> — Developing <b>CLINICS</b> (Ruby on Rails / MongoDB), since Sep 2026</li>
+</ul>
+
 <h3>Where to find me</h3>
 
 <p>
